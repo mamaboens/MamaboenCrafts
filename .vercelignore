@@ -1,0 +1,8 @@
+/.agents
+/.expo
+/dist
+/content
+/docs
+/supabase
+/tests
+*.log

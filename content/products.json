@@ -1,0 +1,330 @@
+{
+  "kategori": [
+    {
+      "slug": "gelang-bunga-manik",
+      "nama": "Gelang Bunga Manik",
+      "deskripsi": "Bunga dari manik biji, dirangkai satu per satu, dengan rantai penyambung."
+    },
+    {
+      "slug": "gelang-kristal-mutiara",
+      "nama": "Gelang Kristal & Mutiara",
+      "deskripsi": "Manik kristal, mutiara, dan batu, dengan kait dan rantai penyambung."
+    },
+    {
+      "slug": "gelang-makrame",
+      "nama": "Gelang Makramé",
+      "deskripsi": "Tali disimpul motif bunga, dengan kait putar."
+    },
+    {
+      "slug": "bag-charm-pita",
+      "nama": "Bag Charm Pita",
+      "deskripsi": "Pita simpul dengan manik dan rumbai untuk tas."
+    },
+    {
+      "slug": "gantungan-kunci",
+      "nama": "Gantungan Kunci Karakter",
+      "deskripsi": "Figur kecil dan simpul tali pada ring warna-warni."
+    },
+    {
+      "slug": "strap-hp-lanyard",
+      "nama": "Strap HP & Lanyard",
+      "deskripsi": "Tali gantung HP dan lanyard dari manik dan rajutan."
+    }
+  ],
+  "produk": [
+    {
+      "slug": "strap-manik-pastel",
+      "nama": "Strap Manik Pastel",
+      "kategori": "strap-hp-lanyard",
+      "bahan": "Manik kaca retak, mutiara sintetis, batu chip, charm kupu-kupu dan bunga; kait lobster",
+      "deskripsi": "Strap manik dengan kait lobster, bisa digantung di HP atau tas. Tiap untai dirangkai dengan campuran mutiara, batu chip, dan charm kecil.",
+      "harga": null,
+      "varian": [
+        {
+          "label": "Pink Peach",
+          "stok": null
+        },
+        {
+          "label": "Lavender Mutiara",
+          "stok": null
+        }
+      ],
+      "foto": [
+        "foto/strap-manik-pastel-detail.jpg"
+      ],
+      "foto_card": "foto/strap-manik-pastel-card.jpg",
+      "foto_asli": "670944da-image.jpg",
+      "perlu_cek_hak_cipta": false,
+      "status": "draf"
+    },
+    {
+      "slug": "gelang-kristal-mutiara-air-tawar",
+      "nama": "Gelang Kristal & Mutiara",
+      "kategori": "gelang-kristal-mutiara",
+      "bahan": "Manik kristal faceted, mutiara air tawar, rantai penyambung, kait lobster",
+      "deskripsi": "Gelang kristal faceted dengan dua butir mutiara di tengah. Rantai penyambung membuat ukurannya bisa disesuaikan.",
+      "harga": null,
+      "varian": [
+        {
+          "label": "Kuning Jingga",
+          "stok": null
+        },
+        {
+          "label": "Biru Bening",
+          "stok": null
+        }
+      ],
+      "foto": [
+        "foto/gelang-kristal-mutiara-air-tawar-detail.jpg"
+      ],
+      "foto_card": "foto/gelang-kristal-mutiara-air-tawar-card.jpg",
+      "foto_asli": "2366e7d0-image.jpg",
+      "perlu_cek_hak_cipta": false,
+      "status": "draf"
+    },
+    {
+      "slug": "gelang-bunga-jingga-hijau",
+      "nama": "Gelang Bunga Jingga Hijau",
+      "kategori": "gelang-bunga-manik",
+      "bahan": "Manik biji (seed bead), manik kristal, rantai penyambung, kait lobster",
+      "deskripsi": "Rangkaian bunga manik biji warna jingga dan hijau, ujung rantai diberi bunga kecil.",
+      "harga": null,
+      "varian": [
+        {
+          "label": "Jingga Hijau Tua",
+          "stok": null
+        },
+        {
+          "label": "Jingga Kuning",
+          "stok": null
+        },
+        {
+          "label": "Jingga Tengah Hitam",
+          "stok": null
+        },
+        {
+          "label": "Hijau Mutiara",
+          "stok": null
+        },
+        {
+          "label": "Hijau Krem",
+          "stok": null
+        }
+      ],
+      "foto": [
+        "foto/gelang-bunga-jingga-hijau-detail.jpg"
+      ],
+      "foto_card": "foto/gelang-bunga-jingga-hijau-card.jpg",
+      "foto_asli": "f212b42b-image.jpg",
+      "perlu_cek_hak_cipta": false,
+      "status": "draf"
+    },
+    {
+      "slug": "gelang-daisy-putih",
+      "nama": "Gelang Daisy Putih",
+      "kategori": "gelang-bunga-manik",
+      "bahan": "Manik biji, manik emas kecil, rantai penyambung, kait lobster",
+      "deskripsi": "Bunga daisy putih yang dirangkai berselang dengan manik hijau. Ringan untuk dipakai sehari-hari.",
+      "harga": null,
+      "varian": [
+        {
+          "label": "Putih Pink",
+          "stok": null
+        },
+        {
+          "label": "Bening Emas",
+          "stok": null
+        },
+        {
+          "label": "Putih Kuning",
+          "stok": null
+        }
+      ],
+      "foto": [
+        "foto/gelang-daisy-putih-detail.jpg"
+      ],
+      "foto_card": "foto/gelang-daisy-putih-card.jpg",
+      "foto_asli": "dc75e757-image.jpg",
+      "perlu_cek_hak_cipta": false,
+      "status": "draf"
+    },
+    {
+      "slug": "gelang-bunga-kristal",
+      "nama": "Gelang Bunga Kristal",
+      "kategori": "gelang-bunga-manik",
+      "bahan": "Manik kristal faceted, manik biji, manik emas, rantai penyambung emas",
+      "deskripsi": "Bunga dari manik kristal faceted yang memantulkan cahaya, dengan tengah manik emas.",
+      "harga": null,
+      "varian": [
+        {
+          "label": "Lavender Peach",
+          "stok": null
+        },
+        {
+          "label": "Biru Bening",
+          "stok": null
+        },
+        {
+          "label": "Merah Putih",
+          "stok": null
+        },
+        {
+          "label": "Hitam Peach",
+          "stok": null
+        }
+      ],
+      "foto": [
+        "foto/gelang-bunga-kristal-detail.jpg"
+      ],
+      "foto_card": "foto/gelang-bunga-kristal-card.jpg",
+      "foto_asli": "fd116057-image.jpg",
+      "perlu_cek_hak_cipta": false,
+      "status": "draf"
+    },
+    {
+      "slug": "gelang-bunga-merah",
+      "nama": "Gelang Bunga Merah",
+      "kategori": "gelang-bunga-manik",
+      "bahan": "Manik kristal, manik biji, mutiara sintetis, rantai penyambung, kait lobster",
+      "deskripsi": "Seri bunga merah dengan paduan putih, bening, krem, atau mutiara. Beberapa model diberi charm di ujung rantai.",
+      "harga": null,
+      "varian": [
+        {
+          "label": "Merah Putih",
+          "stok": null
+        },
+        {
+          "label": "Merah Bening Rapat",
+          "stok": null
+        },
+        {
+          "label": "Merah Bening Spiral",
+          "stok": null
+        },
+        {
+          "label": "Merah Krem",
+          "stok": null
+        },
+        {
+          "label": "Merah Mutiara",
+          "stok": null
+        }
+      ],
+      "foto": [
+        "foto/gelang-bunga-merah-detail.jpg"
+      ],
+      "foto_card": "foto/gelang-bunga-merah-card.jpg",
+      "foto_asli": "df0b9445-image.jpg",
+      "perlu_cek_hak_cipta": false,
+      "status": "draf"
+    },
+    {
+      "slug": "gelang-bunga-pastel",
+      "nama": "Gelang Bunga Pastel",
+      "kategori": "gelang-bunga-manik",
+      "bahan": "Manik biji, manik kristal kecil, manik emas, rantai penyambung",
+      "deskripsi": "Bunga manik biji warna pastel yang dirangkai berselang dengan manik kristal kecil.",
+      "harga": null,
+      "varian": [
+        {
+          "label": "Biru Putih",
+          "stok": null
+        },
+        {
+          "label": "Pink Biru",
+          "stok": null
+        },
+        {
+          "label": "Bening Emas",
+          "stok": null
+        },
+        {
+          "label": "Lilac Pink",
+          "stok": null
+        }
+      ],
+      "foto": [
+        "foto/gelang-bunga-pastel-detail.jpg"
+      ],
+      "foto_card": "foto/gelang-bunga-pastel-card.jpg",
+      "foto_asli": "8afd0194-image.jpg",
+      "perlu_cek_hak_cipta": false,
+      "status": "draf"
+    },
+    {
+      "slug": "gantungan-kunci-biru-bintang",
+      "nama": "Gantungan Kunci Biru Bintang",
+      "kategori": "gantungan-kunci",
+      "bahan": "Ring kunci warna, lonceng, charm bintang, figur resin, tali lilin simpul, manik kristal",
+      "deskripsi": "Gantungan kunci biru dengan lonceng kecil, charm bintang, dan figur resin di ujung tali simpul.",
+      "harga": null,
+      "varian": [
+        {
+          "label": "Model A",
+          "stok": null
+        },
+        {
+          "label": "Model B",
+          "stok": null
+        }
+      ],
+      "foto": [
+        "foto/gantungan-kunci-biru-bintang-detail.jpg"
+      ],
+      "foto_card": "foto/gantungan-kunci-biru-bintang-card.jpg",
+      "foto_asli": "aeae0e49-image.jpg",
+      "perlu_cek_hak_cipta": true,
+      "status": "draf"
+    },
+    {
+      "slug": "gantungan-kunci-cokelat-jingga",
+      "nama": "Gantungan Kunci Cokelat Jingga",
+      "kategori": "gantungan-kunci",
+      "bahan": "Ring kunci warna, tali lilin simpul, charm resin dan akrilik, manik",
+      "deskripsi": "Gantungan kunci nuansa cokelat dan jingga dengan charm resin, simpul tali, dan manik bulat.",
+      "harga": null,
+      "varian": [
+        {
+          "label": "Model Keranjang Roti",
+          "stok": null
+        },
+        {
+          "label": "Model Pita Jingga",
+          "stok": null
+        }
+      ],
+      "foto": [
+        "foto/gantungan-kunci-cokelat-jingga-detail.jpg"
+      ],
+      "foto_card": "foto/gantungan-kunci-cokelat-jingga-card.jpg",
+      "foto_asli": "45ba6672-image.jpg",
+      "perlu_cek_hak_cipta": true,
+      "status": "draf"
+    },
+    {
+      "slug": "gantungan-kunci-pink-lilac",
+      "nama": "Gantungan Kunci Pink Lilac",
+      "kategori": "gantungan-kunci",
+      "bahan": "Ring kunci warna, tali lilin simpul, figur resin, manik AB, manik hati",
+      "deskripsi": "Gantungan kunci pink dan lilac dengan figur resin berkilau dan manik hati di ujung tali.",
+      "harga": null,
+      "varian": [
+        {
+          "label": "Model Capit Lilac",
+          "stok": null
+        },
+        {
+          "label": "Model Awan Pink",
+          "stok": null
+        }
+      ],
+      "foto": [
+        "foto/gantungan-kunci-pink-lilac-detail.jpg"
+      ],
+      "foto_card": "foto/gantungan-kunci-pink-lilac-card.jpg",
+      "foto_asli": "68ca6c26-image.jpg",
+      "perlu_cek_hak_cipta": true,
+      "status": "draf"
+    }
+  ]
+}
